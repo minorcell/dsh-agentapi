@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@qiniu/dsh-agentapi"><img alt="npm version" src="https://img.shields.io/npm/v/%40qiniu%2Fdsh-agentapi?logo=npm"></a>
+  <a href="https://www.npmjs.com/package/@qiniu/dsh-agentapi"><img alt="npm monthly downloads" src="https://img.shields.io/npm/dm/%40qiniu%2Fdsh-agentapi?logo=npm"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
